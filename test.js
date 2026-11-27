@@ -7,7 +7,7 @@ console.log(3+3)  //print value of variable or expression
 console.log("hitesh"); //code should be readable
 
 let age=19;
-let name_="Prince";
+let name_="Prince_kumar";
 let isLogged=true;
 console.log(age);
 console.log(name_);
